@@ -139,7 +139,7 @@ Current automated verification: **18 Jest test suites, 66 tests passing** (`tsc 
 
 ## Project Origin and Credits
 
-- **Original Project:** कOSH: is customized and extended from **Lite (`Lite-Finance-App`)**, originally created by [**Saishhhhhh**](https://github.com/Saishhhhhh/Lite-Finance-App), and is published here publicly with explicit permission from the original author.
+- **Original Project:** कOSH: is built upon [Lite-Finance-App](https://github.com/Saishhhhhh/Lite-Finance-App), originally developed by [Saishhhhhh](https://github.com/Saishhhhhh). It has since evolved into a reimagined personal finance experience, featuring a redesigned interface, expanded financial management capabilities, intelligent insights, and an enhanced Android experience.
 - **Modifications & Extensions (`v2.0.0`):** Rebranded to **कOSH:** with dot-matrix Devanagari brand assets, AMOLED UI/UX system, global balance masking, quick transaction entry, natural language transaction parser, spending calendar, category spending limits, unified recurring payments & reminders, deterministic cash flow forecasting, Ask Kosh analytics, and standalone signed Android release configuration.
 
 ---

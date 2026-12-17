@@ -1,0 +1,45 @@
+# Dependencies & Expo
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+config.bat
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Signing & Credentials
+*.jks
+*.keystore
+signing.properties
+local.properties
+android/app/debug.keystore
+android/local.properties
+
+# Android Build Outputs & Caches
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+*.apk
+*.aab
+
+# Local Financial Data & Backups
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+*.litebackup
+kosh-backup-*.json
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+
+# iOS (untracked)
+ios/

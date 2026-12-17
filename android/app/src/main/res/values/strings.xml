@@ -1,0 +1,5 @@
+<resources>
+  <string name="app_name">कOSH:</string>
+  <string name="expo_system_ui_user_interface_style" translatable="false">automatic</string>
+  <string name="widget_financesummary_description" translatable="false">This month\'s spending and current spendable balance.</string>
+</resources>
